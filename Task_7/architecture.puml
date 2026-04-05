@@ -1,0 +1,106 @@
+@startuml
+skinparam backgroundColor #FAFAFA
+skinparam defaultFontName Arial
+skinparam sequenceMessageAlign center
+skinparam sequenceArrowThickness 1.5
+skinparam noteBorderColor #AAAAAA
+skinparam noteBackgroundColor #FFFFF0
+
+title RAG Pipeline — Request Processing & Quality Evaluation
+
+actor         "User / evaluate.py"  as user
+participant   "RAGPipeline\n(rag.py)"  as rag
+participant   "Query\nSanitiser"  as sanitiser
+database      "ChromaDB\n(synth_flux_kb)"  as chroma
+participant   "Chunk\nPre-filter"  as prefilter
+participant   "Score\nGate"  as gate
+participant   "LLM\n(Groq / llama-3.3)"  as llm
+participant   "Logger\n(logs.jsonl)"  as logger
+
+== Step 1: Query Sanitisation ==
+
+user   -> rag        : answer(query)
+rag    -> sanitiser  : _sanitise_query(query)
+sanitiser -> sanitiser : strip injection prefixes\n(regex)
+
+note over sanitiser #FFE0E0
+  **Failure point A**
+  If injection prefix is NOT in regex,
+  malicious query reaches retrieval.
+end note
+
+sanitiser -> rag     : clean_query
+
+== Step 2: Vector Retrieval ==
+
+rag  -> chroma : collection.query(\n  query_texts=[clean_query],\n  n_results=4, include=[distances])
+
+note over chroma #FFE0E0
+  **Failure point B**
+  Empty index → no chunks returned.
+  Score = 0.0 → forced "I don't know".
+end note
+
+chroma -> rag  : chunks + cosine distances
+
+== Step 3: Chunk Pre-filter ==
+
+rag -> prefilter : _filter_chunks(chunks)
+prefilter -> prefilter : check each chunk\nagainst _INJECTION_RE
+
+note over prefilter #FFE0E0
+  **Failure point C**
+  Injected chunk not matched by regex
+  → slips through to LLM context.
+end note
+
+prefilter -> rag : (safe_chunks, blocked_sources)
+
+== Step 4: Score Gate ==
+
+rag -> gate : best_score = safe_chunks[0].score
+
+alt best_score < MIN_SCORE (0.30)
+  note over gate #E0FFE0
+    Low confidence → skip LLM.
+    Return "I don't have enough information."
+    ✓ Correct for missing-topic questions.
+  end note
+  gate -> rag : low_confidence = True
+  rag -> logger : log(low_confidence=True, sources=[])
+  rag -> user   : {"answer": "I don't have enough...", "low_confidence": True}
+
+else best_score ≥ MIN_SCORE
+  gate -> rag : proceed to LLM
+
+  == Step 5: LLM Generation ==
+
+  rag -> rag  : _build_messages(clean_query, safe_chunks)\n[few-shot + CoT + security rules]
+  rag -> llm  : chat.completions.create(\n  model="llama-3.3-70b-versatile",\n  temperature=0.2)
+
+  note over llm #FFE0E0
+    **Failure point D**
+    Groq API timeout / rate-limit →
+    exception propagates to evaluate.py,
+    logged as error, success=False.
+  end note
+
+  llm -> rag  : assistant message
+
+  == Step 6: Logging & Return ==
+
+  rag -> logger : log(\n  question, topic, elapsed_sec,\n  chunks_found, best_score,\n  answer_length, low_confidence,\n  sources, success, coverage_score)
+  rag -> user   : {"answer": ..., "sources": ..., "scores": ...}
+end
+
+== Step 7: Evaluation (evaluate.py only) ==
+
+user -> user : _is_success(result, expected_outcome)
+note right of user
+  expected="answer"   → success if not low_conf AND len > 100
+  expected="no_answer" → success if low_conf OR "don't know" in answer
+end note
+user -> user : _coverage_score(result)  → 0.0 … 1.0
+user -> user : append to summary report
+
+@enduml

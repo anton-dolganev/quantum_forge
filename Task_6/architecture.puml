@@ -1,0 +1,35 @@
+@startuml
+skinparam backgroundColor #FAFAFA
+skinparam componentStyle rectangle
+skinparam defaultFontName Arial
+
+actor "Operator / Admin" as admin
+
+folder "Task_6/docs/" as docs {
+  file "nexus_station.md" as f1
+  file "..." as fn
+}
+
+file "state.json" as state <<state tracking>>
+file "update.log" as log <<JSON-lines>>
+
+component "update_index.py" as script {
+  component "MD5 differ" as differ
+  component "RecursiveCharacterTextSplitter\n(chunk_size=800, overlap=100)" as splitter
+  component "DefaultEmbeddingFunction\n(all-MiniLM-L6-v2, ONNX)" as embedder
+}
+
+database "ChromaDB\n(Task_3/chroma_db/)" as chroma
+
+cloud "cron\n0 6 * * *" as cron
+
+admin --> docs : drop new .md files
+cron --> script : triggers daily at 06:00
+docs --> differ : scan *.md
+differ --> state : read/write hashes
+differ --> splitter : new or modified files
+splitter --> embedder : text chunks
+embedder --> chroma : upsert / delete chunks
+script --> log : append JSON-line summary
+
+@enduml

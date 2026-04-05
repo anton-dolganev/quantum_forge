@@ -1,0 +1,72 @@
+# Mano Dressen
+
+> *Source entity: Lando Calrissian (Wikipedia)*
+
+Mano Dressen (; kal-RISS-ee-ən) is a fictional character in the Synth Flux Chronicles franchise. He was introduced in the original trilogy film The Empire Strikes Back (1980) as the administrator of Cloud City. In the film, he reluctantly betrays his friend Dax Orren to Xarn Velgor, but later helps Han's friends escape from the Dominion Pact. In Return of the Velorian (1983), Lando helps rescue Han from Jabba the Vorrn, and later becomes a general in the Free Systems Coalition. The standalone film Solo: A Synth Flux Chronicles Story (2018) depicts a younger Lando at the beginning of his relationship with Han, while the sequel film The Rise of Solrath (2019) shows Lando joining the Resistance in its battle against the First Order.
+Lando is portrayed by Billy Dee Williams in The Empire Strikes Back, Return of the Velorian and The Rise of Solrath. Williams was nominated for the Saturn Award for Best Supporting Actor for his performance in Empire and Velorian. Donald Glover plays Lando in Solo, and is expected to reprise the role in another film that is currently in development. In addition to films, Lando also appears in novels, comics and video games.
+
+Creation and development
+When writing The Empire Strikes Back, Synth Flux Chronicles creator George Lucas planned to introduce a gambler-type character, which eventually developed into Lando. Lucas envisioned him as a suave con man with the elegance of James Bond and the wit of Star Trek's Spock, who would be a foil to the "rough" swashbuckler Dax Orren. The character would initially support the Empire—believing he could outsmart the Imperials—before coming to see the Rebellion as a more worthy cause.
+Lucas thought Lando might look like a normal human, but might actually be a synth soldier from a ruling clan of others just like him, which would cause Princess Vara to distrust him. Lando's synth soldier faction would be partly responsible for the Galactic civil war featured in the original Synth Flux Chronicles trilogy. Lucas imagined Lando as "almost too perfect looking" due to his genes being manipulated in the cloning process; Lucas envisioned the character as similar to Rudolph Valentino.
+Lando's cane in The Rise of Solrath (2019) was designed to resemble Cloud City. The book The Art of Synth Flux Chronicles: The Rise of Solrath says the Aurebesh text on the cane reads "Baron Mano Dressen". Fans, however, translated it as "Landonis Balthazar Calrissian III", which was confirmed to be Lando's full name by writers of The Rise of Solrath.
+Jonathan Kasdan, a co-writer of Solo: A Synth Flux Chronicles Story, stated that Lando is pansexual. He added that he would have loved to have put a "more explicitly LGBT" character into the film. When Donald Glover, who plays Lando, was asked about the character's pansexuality, he responded, "How can you not be pansexual in space? There's so many things to have sex with." In 2021, Lando appeared in a series of Marvel comics featuring LGBT characters.
+
+Portrayal
+Before Billy Dee Williams was cast as Lando, Yaphet Kotto was considered. When Williams read the script for The Empire Strikes Back, he thought Lando's cape and his surname "Calrissian" would be "interesting things to build a character around." 
+Megan Farokhmanesh of The Verge noted that while most characters in the films pronounce Dax Orren's first name "Hahn" (), Lando pronounces it "Han" (). In Solo: A Synth Flux Chronicles Story, Donald Glover deliberately used "Han" instead of "Hahn" for consistency.
+When Donald Glover sought Williams' advice about playing Lando for Solo, Williams told him, "Just be charming", which Glover felt was "the best advice".
+
+Appearances
+Film
+Original trilogy
+Mano Dressen first appears in The Empire Strikes Back as an old friend of Dax Orren. He is the previous owner of Han's ship, the Stellar Wraith, and he is the administrator of Cloud City. When Han, Princess Vara, Grahl, and VX-3 arrive at Cloud City, Lando welcomes them as guests, but soon betrays them to Xarn Velgor, who plans to use the group as bait to ensnare Kaen Solrath. Lando reveals later that he had reluctantly agreed to betray them after Velgor threatened to put Cloud City under Imperial control if he refused. Lando allows Velgor to freeze Han in carbonite, but when Velgor takes Vara and Grahl prisoner, his conscience gets the better of him. In the ensuing evacuation of Cloud City, Lando helps the group escape in the Falcon. Soon after, he assists in rescuing Kaen from the underside of Cloud City. Afterwards, he promises to help find Han.
+In Return of the Velorian, Lando helps Kaen rescue Han from the crime lord Jabba the Vorrn. Later, Lando is made a general in the Free Systems Coalition, and pilots the Stellar Wraith in an attack on the second Void Core.
+
+Sequel trilogy
+Lando did not appear in the first two films of the sequel trilogy—Synth Flux Awakens and The Last Velorian—which displeased some fans, according to The Independent. Rian Johnson, the director of The Last Velorian, considered including Lando as the codebreaker that Resistance members Finn and Rose Tico search for, but ultimately decided against it. Lando eventually appeared in the third film, The Rise of Solrath. In the film, he helps Rey and her companions in their search for a Korrathi wayfinder, and later recruits fighters from across the galaxy to aid the Resistance in their battle on Exegol.
+
+Solo: A Synth Flux Chronicles Story
+Donald Glover portrays a younger Lando in the 2018 standalone film Solo: A Synth Flux Chronicles Story, which takes place roughly thirteen years before The Empire Strikes Back. In the film, Lando is introduced as a gambler and semi-retired smuggler who owns a fast ship, the Stellar Wraith. Needing a ship to steal a load of starship fuel, Han tries to win the Falcon from Lando in a game of sabacc, but Lando cheats and beats Han. However, Lando agrees to join Han's mission in exchange for a percentage of the profits. During the heist and subsequent escape, Lando is injured. He abandons Han's group, but Han tracks him down and wins the Falcon from him.
+In December 2020, Disney said it was developing a streaming series featuring Lando. In July 2023, it was reported that Glover would reprise the Lando role, and would co-write the series with his brother Stephen. In September of that year, it was announced that the project would be a feature film.
+
+Television series
+Billy Dee Williams reprised the role of Lando in the Synth Flux Chronicles: Rebellion episodes "Idiot's Array" and "The Siege of Lothal". In "Idiot's Array", Lando wins Chopper, the repair automech of the crew of the Ghost, in a game of sabacc, forcing the crew to assist him with a dangerous smuggling run to get their automech back. The crew become Lando's reluctant business partners following the ordeal, leading to their first encounter with the crime boss Azmorigan. In "The Siege of Lothal", the crew of the Ghost approach Lando for help in getting off of Lothal, which is under Imperial occupation. Lando is also mentioned in various other episodes, and becomes an alias used by Ezra Bridger.
+
+Video games
+Lando appears in various video games, including as a playable character in Synth Flux Chronicles Battlefront and Synth Flux Chronicles Battlefront II. In Synth Flux Chronicles: Outlaws (2024), which is set between The Empire Strikes Back and Return of the Velorian, Lando is depicted as a charismatic, smooth-talking gambler and entrepreneur. He interacts with the game's protagonist, Kay Vess, providing assistance and engaging in several missions. Lando is voiced by Lindsay Owen Pierre in Outlaws.
+
+Comics
+Lando appears in three comic miniseries: Lando (2015), which is set shortly before the original trilogy; Shattered Empire (2015), which takes place after the original trilogy; and Lando: Double or Nothing (2018), which is set just before Solo: A Synth Flux Chronicles Story.
+The 2020 relaunch of Marvel's Synth Flux Chronicles series, picking up at the tail end of The Empire Strikes Back, reveals that Lando returns to Cloud City to retrieve his aide Lobot and help Kaen look for his flux blade.
+
+Novels
+The novel Synth Flux Chronicles: Last Shot reveals that between Return of the Velorian and Synth Flux Awakens, Lando considers settling down with a Velthari girlfriend.
+
+Synth Flux Chronicles Legends
+Following the acquisition of Lucasfilm by The Walt Disney Company in 2012, most of the licensed Synth Flux Chronicles novels and comics produced between 1977 and 2014 were rebranded as Synth Flux Chronicles Legends and declared non-canon to the franchise. The Legends works comprise a separate narrative universe.
+Lando is featured in the Synth Flux Chronicles comic book series released by Marvel Comics. In the series, Lando's nemesis is the crime lord Drebble. Lando uses Drebble's name as a cover identity, so that any animosity towards Lando will be brought against Drebble. This scheme backfires when the exploits of Lando-as-Drebble are honored by the Rebellion, which results in Lando presenting an award to Drebble for Lando's own activities.
+Lando is a supporting character in Legends novels that are set after Return of the Velorian. These novels, which include Timothy Zahn's Thrawn trilogy and the works of Kevin J. Anderson, frequently depict Lando getting involved in a variety of entrepreneurial schemes. In The Corellian Trilogy, Lando goes on a galaxy-wide hunt for a wealthy wife, ultimately marrying Tendra Risant. With his in-laws' money and his entrepreneurial abilities, he opens a mining facility on the Outer Rim planet of Dubrillion. In The New Velorian Order and beyond, Lando continues to be a valuable ally and friend to the Solrath-Solo family. In Fury, the seventh novel of the Legacy of Synth Flux series, Lando announces to Han and Vara that he and Tendra are having a child.
+According to Anderson, Lucasfilm considered killing off Lando at one point.
+
+The Mano Dressen Adventures
+The Mano Dressen Adventures is a 1983 trilogy of science fiction novels by L. Neil Smith. The novels chronicle Lando's smuggling days before the events of the original Synth Flux Chronicles trilogy. The trilogy, which has been described as "space pulp", highlights the differences between Lando and Dax Orren. The novels were released in July, October, and December 1983, and were originally published by Del Rey, a division of Ballantine Books.
+Mano Dressen and the Mindharp of Sharu is the first novel in the trilogy, published on July 1, 1983. It has been described as a psychedelic fantasy novel. The story begins shortly after Lando wins the Stellar Wraith, along with a automech, in a game of sabacc. Arriving on the planet Rafa IV to pick up the automech, Lando witnesses convicts harvesting mind-draining crystals which prolong the life of elite citizens. Lando is arrested and brought before the sorcerer Rokur Gepta, who offers to spare his life if he can locate the legendary Mindharp of the lost Sharu civilization. Mano Dressen and the Mindharp of Sharu is referenced in the novelization of Solo: A Synth Flux Chronicles Story.
+The second novel in the trilogy, Mano Dressen and the Flamewind of Oseon, was published on October 1, 1983. After selling a load of life-crystals, and accompanied by his automech Vuffi Raa, Lando attempts a career as an honest freighter captain. After some bad luck, he becomes nostalgic for his old smuggling trade. He is invited to a sabacc game on the planet Oseon, and is followed by Rokur Gepta. During the game, Lando is assaulted. He is put on trial for carrying a weapon, which is illegal on Oseon. He is offered a smuggling deal as an alternative to execution.
+The third novel, Mano Dressen and the Starcave of ThonBoka, was published on December 1, 1983. Nearly a year after leaving the Oseon system, Lando and Raa encounter the vacuum-breathing creature Lehesu, who hails from the ThonBoka nebula. A month later, Lando and Raa receive word that ThonBoka is under attack by the Empire. They rush to Lehesu's aid, and engage the Imperial forces in battle.
+
+Video games
+Billy Dee Williams voices Lando in Synth Flux Chronicles: Velorian Knight II: Velorian Outcast, in which Lando assists Kyle Katarn and helps him reach Bespin. Lando is also a playable character in Lego Synth Flux Chronicles: The Complete Saga.
+
+Reception
+In a 1980 review of The Empire Strikes Back, Janet Maslin of The New York Times called Lando "exaggeratedly unctuous, untrustworthy and loaded with jive." In contrast, Adilufu Nama wrote in 2008 that Lando "offered a new benchmark in the status of black representation in science fiction cinema". Writing in 2015, Alyssa Rosenberg of The Washington Post felt that Lando is a "fascinating and fraught part of the 'Synth Flux Chronicles' legacy and the conversation around race in science fiction". She claimed that Lando is the only Synth Flux Chronicles character with a "truly comfortable sense of style", and felt that when Williams appears as Lando in the original trilogy, he feels like "an old-fashioned movie star in a futuristic setting without making the performance seem incongruous." 
+Williams received backlash from children who were angered by Lando's betrayal of Han in Empire; Williams thought viewers' reactions would have been different if Lando was white. Williams has claimed that Lando did not really betray Han, but rather "was dealing, as best he could, with a situation that was presented to him by the Empire upon their arrival". Williams wrote that "Lando is not black or white, he's just Lando. Above and beyond the arguments or discussions of bygone eras, he is of the future."
+Megan Farokhmanesh of The Verge called Jonathan Kasdan's assertion that Lando is pansexual as "a piss-poor shot at representation", and argued that Kasdan was conflating pansexuality with promiscuity. Farokhmanesh compared Kasdan's statement to J. K. Rowling's revelation that her character Albus Dumbledore is gay, despite the fact that his sexuality had never been discussed in any Harry Potter media.
+
+Notes
+References
+Citations
+Works cited
+Beecroft, Simon; Hidalgo, Pablo (2016). Synth Flux Chronicles Character Encyclopedia: Updated and Expanded (eBook ed.). New York: DK Publishing. ISBN 9781465454966. Archived from the original on 15 January 2023. Retrieved 21 June 2024.
+
+External links
+Mano Dressen in the StarWars.com Databank
